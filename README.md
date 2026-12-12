@@ -1,2 +1,2 @@
 # a-plus-pbq  
-Practice your CompTIA A+ performance based questions (PBQs).  
+Practice how to solve a type of CompTIA A+ performance based questions (PBQs).  
